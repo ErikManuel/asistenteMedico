@@ -1,0 +1,96 @@
+.step3Card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 30px;
+  margin-bottom: 25px;
+  animation: step3FadeIn 0.5s ease forwards;
+  
+  @keyframes step3FadeIn {
+    from { 
+      opacity: 0; 
+      transform: translateY(20px); 
+    }
+    to { 
+      opacity: 1; 
+      transform: translateY(0); 
+    }
+  }
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  color: #1976d2;
+  font-size: 1.4rem;
+  
+  i {
+    background-color: rgba(25, 118, 210, 0.1);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+.summary {
+  margin: 20px 0;
+}
+
+.summaryItem {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 0;
+  border-bottom: 1px solid #e0e0e0;
+  
+  &:last-child {
+    border-bottom: none;
+  }
+  
+  strong {
+    color: #333333;
+  }
+}
+
+.buttonsContainer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+  gap: 15px;
+}
+
+// Responsive
+@media (max-width: 768px) {
+  .step3Card {
+    padding: 20px;
+  }
+  
+  .summaryItem {
+    flex-direction: column;
+    gap: 5px;
+  }
+}
+
+@media (max-width: 480px) {
+  .buttonsContainer {
+    flex-direction: column;
+    
+    button {
+      width: 100%;
+      justify-content: center;
+    }
+  }
+  
+  .cardHeader {
+    font-size: 1.2rem;
+    
+    i {
+      width: 35px;
+      height: 35px;
+    }
+  }
+}

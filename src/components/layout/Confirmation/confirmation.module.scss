@@ -1,0 +1,84 @@
+// confirmation.module.scss
+.confirmationCard {
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 40px;
+  margin-bottom: 25px;
+  text-align: center;
+  animation: confirmationFadeIn 0.5s ease forwards;
+  
+  // Definir la animación aquí mismo
+  @keyframes confirmationFadeIn {
+    from { 
+      opacity: 0; 
+      transform: translateY(20px); 
+    }
+    to { 
+      opacity: 1; 
+      transform: translateY(0); 
+    }
+  }
+}
+
+.confirmationIcon {
+  font-size: 4rem;
+  color: #388e3c; // Verde de éxito
+  margin-bottom: 20px;
+}
+
+.confirmationTitle {
+  color: #388e3c; // Verde de éxito
+  margin-bottom: 15px;
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.confirmationText {
+  margin-bottom: 15px;
+  color: #666666;
+  line-height: 1.6;
+}
+
+.confirmationButton {
+  margin-top: 25px;
+  padding: 14px 28px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #1976d2; // Azul primario
+  color: white;
+  
+  &:hover {
+    background-color: #4791db; // Azul primario claro
+    transform: translateY(-2px);
+  }
+}
+
+// Responsive
+@media (max-width: 768px) {
+  .confirmationCard {
+    padding: 30px 20px;
+  }
+  
+  .confirmationTitle {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .confirmationButton {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .confirmationIcon {
+    font-size: 3rem;
+  }
+}

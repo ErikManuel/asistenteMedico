@@ -1,0 +1,176 @@
+// step1.module.scss
+.step1Card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 30px;
+  margin-bottom: 25px;
+  animation: step1FadeIn 0.5s ease forwards;
+  
+  @keyframes step1FadeIn {
+    from { 
+      opacity: 0; 
+      transform: translateY(20px); 
+    }
+    to { 
+      opacity: 1; 
+      transform: translateY(0); 
+    }
+  }
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  color: #1976d2;
+  font-size: 1.4rem;
+  
+  i {
+    background-color: rgba(25, 118, 210, 0.1);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+.symptomGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.symptomItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 15px;
+  border-radius: 12px;
+  background-color: rgba(25, 118, 210, 0.05);
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  
+  &:hover {
+    background-color: rgba(25, 118, 210, 0.1);
+    transform: translateY(-3px);
+  }
+  
+  &.selected {
+    background-color: rgba(25, 118, 210, 0.15);
+    border-color: #1976d2;
+  }
+}
+
+.symptomIcon {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #1976d2;
+}
+
+.symptomName {
+  font-weight: 500;
+  text-align: center;
+}
+
+.painScaleContainer {
+  margin: 30px 0;
+}
+
+.scaleHeader {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.painScale {
+  display: flex;
+  height: 50px;
+  background: linear-gradient(to right, #4caf50, #ffc107, #f57c00, #d32f2f);
+  border-radius: 25px;
+  overflow: hidden;
+  margin-bottom: 15px;
+}
+
+.painLevel {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  position: relative;
+  
+  &:hover {
+    transform: scale(1.05);
+  }
+  
+  &.selected::after {
+    content: "";
+    position: absolute;
+    top: -10px;
+    width: 20px;
+    height: 20px;
+    background-color: white;
+    border: 3px solid #1976d2;
+    border-radius: 50%;
+  }
+}
+
+.scaleLabels {
+  display: flex;
+  justify-content: space-between;
+  color: #666666;
+  font-size: 0.9rem;
+}
+
+.formFooter {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 30px;
+}
+
+// Responsive
+@media (max-width: 768px) {
+  .symptomGrid {
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  }
+  
+  .painLevel {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .step1Card {
+    padding: 20px;
+  }
+  
+  .symptomGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .formFooter {
+    button {
+      width: 100%;
+      justify-content: center;
+    }
+  }
+  
+  .cardHeader {
+    font-size: 1.2rem;
+    
+    i {
+      width: 35px;
+      height: 35px;
+    }
+  }
+}

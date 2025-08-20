@@ -1,0 +1,120 @@
+// MedicalAssistant.module.scss
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  min-height: 100vh;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+  padding: 20px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 15px;
+  
+  i {
+    background-color: #1976d2; // Azul primario
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+  }
+}
+
+.title {
+  color: #1976d2; // Azul primario
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.subtitle {
+  color: #666666; // Texto claro
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.5;
+}
+
+.progressContainer {
+  display: flex;
+  margin-bottom: 30px;
+  gap: 5px;
+}
+
+.progressStep {
+  flex: 1;
+  height: 6px;
+  background-color: #e0e0e0; // Borde gris
+  border-radius: 3px;
+  transition: background-color 0.3s ease;
+  
+  &.active {
+    background-color: #1976d2; // Azul primario
+  }
+}
+
+// Footer protegido
+.protectedFooter {
+  margin-top: 40px;
+  padding: 20px;
+  text-align: center;
+  color: #666666;
+  border-top: 1px solid #e0e0e0;
+  font-size: 0.9rem;
+}
+
+// Responsive
+@media (max-width: 768px) {
+  .container {
+    padding: 15px;
+  }
+  
+  .title {
+    font-size: 1.8rem;
+  }
+  
+  .subtitle {
+    font-size: 1rem;
+  }
+  
+  .header {
+    padding: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header {
+    padding: 10px 0;
+  }
+  
+  .logo i {
+    width: 50px;
+    height: 50px;
+    font-size: 24px;
+  }
+  
+  .title {
+    font-size: 1.6rem;
+  }
+  
+  .subtitle {
+    font-size: 0.9rem;
+  }
+  
+  .protectedFooter {
+    padding: 15px;
+    font-size: 0.8rem;
+  }
+}
